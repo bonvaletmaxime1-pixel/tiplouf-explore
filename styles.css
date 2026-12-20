@@ -46,6 +46,7 @@ main{max-width:1080px;margin:0 auto;padding:1.2rem}
 .social-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.5rem 0}
 .social-card{background:var(--blanc-casse);border-radius:20px;padding:2rem;text-align:center}
 .handle{font-weight:700;font-size:1.1rem}
+.about-titles h2{background:var(--vert-foret);color:var(--blanc-casse);border-radius:14px;padding:1rem 1.4rem;margin:1.1rem 0 0;box-shadow:0 10px 24px rgba(47,93,80,.25)}
 footer{text-align:center;padding:2rem 1rem;background:var(--vert-foret);color:var(--blanc-casse)}
 footer a{color:var(--beige-sable)}
 @media(max-width:760px){.hero,.counters{grid-template-columns:1fr}.hero{padding:1.4rem}}
