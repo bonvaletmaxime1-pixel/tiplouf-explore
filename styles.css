@@ -47,6 +47,8 @@ main{max-width:1080px;margin:0 auto;padding:1.2rem}
 .social-card{background:var(--blanc-casse);border-radius:20px;padding:2rem;text-align:center}
 .handle{font-weight:700;font-size:1.1rem}
 .about-titles h2{background:var(--vert-foret);color:var(--blanc-casse);border-radius:14px;padding:1rem 1.4rem;margin:1.1rem 0 0;box-shadow:0 10px 24px rgba(47,93,80,.25)}
+.about-text{background:var(--blanc-casse);border-radius:0 0 14px 14px;padding:1.2rem 1.4rem 1.4rem;font-size:1.05rem}
+.about-text p{margin:.6rem 0}
 .records{background:var(--blanc-casse);border-radius:0 0 14px 14px;padding:1.2rem 1.4rem 1.4rem}
 .records-title{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--bleu-riviere);font-size:1.15rem;margin:.2rem 0 1rem}
 .records-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem}
