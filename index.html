@@ -148,7 +148,19 @@
         </article>
         <article class="record-card record-waiting">
           <span class="record-distance">Marathon</span>
-          <span class="record-time record-hourglass" role="img" aria-label="En attente">⏳</span>
+          <span class="record-time"><svg class="hourglass" viewBox="0 0 60 84" role="img" aria-label="Sablier en attente du marathon">
+            <defs>
+              <clipPath id="sablier-haut"><path d="M15 13 H45 C45 27 36 35 30 41 C24 35 15 27 15 13 Z"/></clipPath>
+              <clipPath id="sablier-bas"><path d="M15 71 H45 C45 57 36 49 30 43 C24 49 15 57 15 71 Z"/></clipPath>
+            </defs>
+            <g clip-path="url(#sablier-haut)"><polygon class="sand-top" points="14,13 46,13 30,42"/></g>
+            <g clip-path="url(#sablier-bas)"><polygon class="sand-bottom" points="14,72 46,72 30,43"/></g>
+            <line class="sand-stream" x1="30" y1="42" x2="30" y2="70"/>
+            <path class="hourglass-glass" d="M15 13 H45 C45 27 36 35 30 41 C24 35 15 27 15 13 Z"/>
+            <path class="hourglass-glass" d="M15 71 H45 C45 57 36 49 30 43 C24 49 15 57 15 71 Z"/>
+            <rect class="hourglass-cap" x="10" y="6" width="40" height="6" rx="3"/>
+            <rect class="hourglass-cap" x="10" y="72" width="40" height="6" rx="3"/>
+          </svg></span>
           <span class="record-date">À venir…</span>
         </article>
         <article class="record-card record-longest">

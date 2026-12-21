@@ -55,8 +55,16 @@ main{max-width:1080px;margin:0 auto;padding:1.2rem}
 .record-time{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.7rem;line-height:1.15;color:var(--texte)}
 .record-date{opacity:.75;font-size:.92rem}
 .record-waiting{border:2px dashed var(--bleu-riviere);background:transparent}
-.record-hourglass{display:inline-block;animation:sablier 2.4s ease-in-out infinite}
-@keyframes sablier{0%,100%{transform:rotate(0deg)}50%{transform:rotate(180deg)}}
+.hourglass{width:44px;height:62px;display:block;animation:sablier-retourne 5s ease-in-out infinite}
+.hourglass-glass{fill:rgba(90,143,189,.12);stroke:var(--vert-foret);stroke-width:2.5}
+.hourglass-cap{fill:var(--vert-foret)}
+.sand-top{fill:#C9A227;transform-origin:30px 42px;animation:sable-haut 5s linear infinite}
+.sand-bottom{fill:#C9A227;transform-origin:30px 72px;animation:sable-bas 5s linear infinite}
+.sand-stream{stroke:#C9A227;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:3 4;animation:grains 5s linear infinite}
+@keyframes sable-haut{0%{transform:scaleY(1)}78%,100%{transform:scaleY(0)}}
+@keyframes sable-bas{0%{transform:scaleY(0)}78%,100%{transform:scaleY(1)}}
+@keyframes grains{0%{stroke-dashoffset:14;opacity:1}76%{opacity:1}80%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes sablier-retourne{0%,80%{transform:rotate(0deg)}92%,100%{transform:rotate(180deg)}}
 footer{text-align:center;padding:2rem 1rem;background:var(--vert-foret);color:var(--blanc-casse)}
 footer a{color:var(--beige-sable)}
 @media(max-width:760px){.hero,.counters{grid-template-columns:1fr}.hero{padding:1.4rem}}
