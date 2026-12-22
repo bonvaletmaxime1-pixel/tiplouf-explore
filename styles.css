@@ -51,6 +51,8 @@ main{max-width:1080px;margin:0 auto;padding:1.2rem}
 .about-text p{margin:.6rem 0}
 .records{background:var(--blanc-casse);border-radius:0 0 14px 14px;padding:1.2rem 1.4rem 1.4rem}
 .records-title{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--bleu-riviere);font-size:1.15rem;margin:.2rem 0 1rem}
+.records-title-years{margin-top:1.6rem}
+.records-note{margin:1rem 0 0;font-style:italic;opacity:.85}
 .records-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem}
 .record-card{background:var(--beige-sable);border-radius:14px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.15rem}
 .record-distance{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--vert-foret)}
